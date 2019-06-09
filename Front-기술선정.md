@@ -23,4 +23,4 @@
 
 
 ## vue.js 관련 참고
-* vuejs / awesome-vue
+* vuejs / awesome-vue - vue.js 관련 레퍼런스 페이지
