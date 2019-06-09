@@ -9,6 +9,7 @@
 
 ## Visual Studio Code 로 선정!
 * TypeScript기반으로 제작됨
+* TypeScript 지원은 인텔리제이보다 잘된다고 함
 * 플러그인이 다양함
 * Free IDE
 
