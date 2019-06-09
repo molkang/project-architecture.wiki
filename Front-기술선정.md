@@ -21,6 +21,7 @@
 * vuetify vs element-ui npm trend 대등
 * element-ui는 default언어가 중국어
 * element-ui가 문서화가 더 잘되어있다고함
+* template 제공 생태계 조사해야함
 
 
 ## vue.js 관련 참고
